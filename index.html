@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthTech Solutions - Revolutionary Healthcare Technology</title>
+    <meta name="description" content="Transform healthcare with our cutting-edge AI-powered solutions. Improve patient outcomes, streamline operations, and reduce costs with HealthTech Solutions.">
+    <meta property="og:title" content="HealthTech Solutions - Revolutionary Healthcare Technology">
+    <meta property="og:description" content="Transform healthcare with our cutting-edge AI-powered solutions. Improve patient outcomes, streamline operations, and reduce costs.">
+    <meta property="og:image" content="https://source.unsplash.com/1200x630/medical,technology">
+    <meta property="og:url" content="https://healthtech-solutions.com">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Vercel Analytics -->
+    <script defer src="https://cdn.vercel-analytics.com/v1/script.js"></script>
+    <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ff0026',
+                        secondary: '#ff00a6',
+                        accent: '#ff5a00'
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Heroicons -->
+    <script src="https://unpkg.com/heroicons@2.0.18/24/outline/index.js" type="module"></script>
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #ff0026 0%, #ff00a6 50%, #ff5a00 100%);
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .counter {
+            font-weight: 700;
+            font-size: 2.5rem;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .mobile-menu {
+            transform: translateX(-100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        .mobile-menu.open {
+            transform: translateX(0);
+        }
+    </style>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "HealthTech Solutions",
+        "description": "Revolutionary healthcare technology solutions powered by AI",
+        "url": "https://healthtech-solutions.com",
+        "logo": "https://source.unsplash.com/200x200/medical,logo",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+1-555-HEALTH",
+            "contactType": "customer service"
+        }
+    }
+    </script>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-lg z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold gradient-bg bg-clip-text text-transparent">HealthTech</h1>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="nav-link text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Home</a>
+                        <a href="#features" class="nav-link text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Features</a>
+                        <a href="#about" class="nav-link text-gray-700 hover:text-primary transition-colors duration-200 font-medium">About</a>
+                        <a href="#pricing" class="nav-link text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Pricing</a>
+                        <a href="#testimonials" class="nav-link text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Testimonials</a>
+                        <a href="#faq" class="nav-link text-gray-700 hover:text-primary transition-colors duration-200 font-medium">FAQ</a>
+                        <a href="#contact" class="nav-link text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="hidden md:block">
+                    <a href="#contact" data-project-link class="bg-primary text-white px-6 py-2 rounded-lg font-semibold hover:bg-primary/90 transition-all duration-200 transform hover:scale-105">Get Started</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-primary focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu md:hidden fixed top-16 left-0 w-full h-screen bg-white shadow-lg">
+            <div class="px-4 pt-4 pb-6 space-y-4">
+                <a href="#home" class="block text-gray-700 hover:text-primary font-medium py-2">Home</a>
+                <a href="#features" class="block text-gray-700 hover:text-primary font-medium py-2">Features</a>
+                <a href="#about" class="block text-gray-700 hover:text-primary font-medium py-2">About</a>
+                <a href="#pricing" class="block text-gray-700 hover:text-primary font-medium py-2">Pricing</a>
+                <a href="#testimonials" class="block text-gray-700 hover:text-primary font-medium py-2">Testimonials</a>
+                <a href="#faq" class="block text-gray-700 hover:text-primary font-medium py-2">FAQ</a>
+                <a href="#contact" class="block text-gray-700 hover:text-primary font-medium py-2">Contact</a>
+                <a href="#contact" data-project-link class="block bg-primary text-white px-6 py-3 rounded-lg font-semibold text-center mt-6">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-16 min-h-screen flex items-center relative overflow-hidden">
+        <div class="absolute inset-0 gradient-bg opacity-10"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <h1 class="text-5xl lg:text-7xl font-bold leading-tight mb-6">
+                        Revolutionary
+                        <span class="gradient-bg bg-clip-text text-transparent">Healthcare</span>
+                        Technology
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Transform patient care with our AI-powered healthcare solutions. Improve outcomes, reduce costs, and streamline operations with cutting-edge technology.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" data-project-link class="bg-primary text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-primary/90 transition-all duration-200 transform hover:scale-105 text-center">
+                            Start Free Trial
+                        </a>
+                        <a href="#features" class="border-2 border-primary text-primary px-8 py-4 rounded-lg font-semibold text-lg hover:bg-primary hover:text-white transition-all duration-200 text-center">
+                            Learn More
+                        </a>
+                    </div>
+                    
+                    <!-- Trust Indicators -->
+                    <div class="mt-12 pt-8 border-t border-gray-200">
+                        <p class="text-sm text-gray-500 mb-4">Trusted by leading healthcare organizations</p>
+                        <div class="flex items-center space-x-8 opacity-60">
+                            <img src="https://source.unsplash.com/120x40/hospital,logo" alt="Hospital Logo" class="h-8 grayscale">
+                            <img src="https://source.unsplash.com/120x40/medical,clinic" alt="Clinic Logo" class="h-8 grayscale">
+                            <img src="https://source.unsplash.com/120x40/healthcare,center" alt="Healthcare Logo" class="h-8 grayscale">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in float-animation">
+                    <img src="https://source.unsplash.com/800x600/medical,technology,doctor" alt="Healthcare Technology" class="rounded-2xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-6">Powerful Features</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Our comprehensive suite of healthcare technology solutions designed to revolutionize patient care and operational efficiency.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="fade-in bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">AI-Powered Diagnostics</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Advanced machine learning algorithms that assist healthcare professionals in accurate and rapid diagnosis, reducing human error and improving patient outcomes.
+                    </p>
+                </div>
+                
+                <div class="fade-in bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Real-Time Analytics</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Comprehensive dashboards and reporting tools that provide real-time insights into patient data, operational metrics, and performance indicators.
+                    </p>
+                </div>
+                
+                <div class="fade-in bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-accent/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24
